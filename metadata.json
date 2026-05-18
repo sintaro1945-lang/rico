@@ -1,0 +1,8 @@
+{
+  "name": "Digital CV - Rico Muhammad Adima",
+  "description": "A modern and professional digital CV for Rico Muhammad Adima",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
